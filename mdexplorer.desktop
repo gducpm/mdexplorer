@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=mdexplorer
+GenericName=Markdown Viewer
+Comment=Quickly view Markdown Files with fast navigation
+Exec=mdexplorer.py %f
+Icon=accessories-text-editor
+Terminal=false
+MimeType=text/markdown;text/x-markdown;
+Categories=Utility;GTK;
+Keywords=markdown;viewer;render;
+StartupNotify=true
